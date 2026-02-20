@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #f8fafc;
+}
+
+.nuxt-gradient {
+  background: linear-gradient(135deg, #00dc82 0%, #36e4da 100%);
+}
+
+.nuxt-text-gradient {
+  background: linear-gradient(135deg, #00dc82 0%, #10b981 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
